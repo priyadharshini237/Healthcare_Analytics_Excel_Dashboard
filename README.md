@@ -109,7 +109,7 @@ Insights & Visualization
 
 ## 📷 Dashboard Preview
 
-<img width="100%" alt="Healthcare Lipid Profile Dashboard" src="healthcare_analysis.jpg">
+<img width="100%" alt="Healthcare Lipid Profile Dashboard" src="healthcare_analysis.jpeg">
 
 ---
 

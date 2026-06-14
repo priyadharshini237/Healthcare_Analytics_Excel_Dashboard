@@ -1,4 +1,4 @@
-# 🩺 Clinical Lipid Profile Analysis Dashboard
+# 🩺 Healthcare Lipid Profile Analysis Dashboard
 
 An interactive healthcare analytics dashboard built using **Microsoft Excel**, **Power Query**, **Pivot Tables**, and **Pivot Charts** to analyze patient lipid profile data and identify cardiovascular risk patterns.
 

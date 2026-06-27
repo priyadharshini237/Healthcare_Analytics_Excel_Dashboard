@@ -107,19 +107,6 @@ Insights & Visualization
 
 ---
 
-## 📂 Repository Structure
-
-```
-Clinical_Lipid_Profile_Analysis_Dashboard
-│
-├── Clinical_Lipid_Profile_Dashboard.xlsx
-├── README.md
-└── images
-    └── dashboard_preview.png
-```
-
----
-
 ## 🚀 Skills Demonstrated
 
 - Data Cleaning
